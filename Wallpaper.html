@@ -1,0 +1,224 @@
+<style>
+@charset "iso-8859-1";
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"poppins",sans-serif;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #242424;
+    margin: 0;
+    padding: 0;
+}
+
+.gallery-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #fff;
+    text-shadow: #0000009c;
+    size: 3rem;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+.grid-item {
+    backdrop-filter: blur(10px);
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.grid-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.grid-item:hover { 
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+} 
+.grid-item:hover img { 
+    transform: scale(1.1); 
+    transition: transform 0.2s, box-shadow 0.2s; 
+}
+
+      ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    background-color: #0000009c;
+  }
+  
+  li {
+    float: left;
+    padding: 14px 16px;
+    margin-left: 18%;
+  }
+  
+  li a {
+    display: block;
+    color: white;
+    font-size:1.5rem;
+    border-radius:10px;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+  }
+  li a:hover {
+    transform: scale(1.1); 
+    background-color: black;
+    color: #dbdf1c;
+  }
+
+  .container{
+   max-width: 1200px;
+   margin:0 auto;
+   padding:3rem 2rem;
+   backdrop-filter: blur(10px);
+
+}
+
+  .container .products-container{
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+   gap:2rem;
+   border-radius: 20px;
+}
+
+.container .products-container .product{
+   text-align: center;
+   padding:3rem 2rem;
+   box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+   outline: .1rem solid white;
+   outline-offset: -1.5rem;
+   cursor: pointer;
+   border-radius: 20px;
+}
+
+.container .products-container .product:hover{
+   outline: .2rem solid #dbdf1c;
+   outline-offset: 0;
+   border-radius: 20px; 
+}
+
+.container .products-container .product img{
+   height: 8rem;
+   border-radius: 20px;
+}
+
+.container .products-container .product:hover img{
+   transform: scale(.9);
+}
+
+.container .products-container .product h3{
+   padding:.5rem 0;
+   font-size: 2rem;
+   color:#444;
+}
+footer {
+    text-align: center;
+    padding: 3px;
+    font-size: 1.5rem ;
+    backdrop-filter: blur(10px);
+    background-color: rgba(0, 0, 0, 0.418);
+    color: rgb(177, 177, 177);
+  }
+  .fa {
+    padding: 20px;
+    font-size: 30px;
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    text-decoration: none;
+    margin: 5px 2px;
+    border-radius: 10px;
+  }
+  
+  .fa:hover {
+      opacity: 0.7;
+  }
+  
+  .fa-facebook {
+    background: #3B5998;
+    color: white;
+  }
+  .fa-instagram {
+    background: #125688;
+    color: white;
+  }
+</style>
+<!DOCTYPE html>
+<html lang="en">
+<HTML>
+    <HEAD>
+    <TITLE> Cars Wallpapers </TITLE>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    </HEAD>
+    <BODY>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="login.html">Log In</a></li>
+            <li><a href="Wallpaper.html">Wallpapers</a></li>
+        </ul>
+        <div class="gallery-container">
+            <h1>Cars Gallery</h1>
+            <div class="grid-container">
+                <div class="grid-item"><img src="images/20.PNG" alt="Image 1"></div>
+                <div class="grid-item"><img src="images/21.png" alt="Image 2"></div>
+                <div class="grid-item"><img src="images/3.png" alt="Image 3"></div>
+                <div class="grid-item"><img src="images/4.PNG" alt="Image 4"></div>
+                <div class="grid-item"><img src="images/22.png" alt="Image 5"></div>
+                <div class="grid-item"><img src="images/6.png" alt="Image 6"></div>
+                <div class="grid-item"><img src="images/7.PNG" alt="Image 7"></div>
+                <div class="grid-item"><img src="images/8.png" alt="Image 8"></div>
+                <div class="grid-item"><img src="images/9.png" alt="Image 9"></div>
+                <div class="grid-item"><img src="images/23.PNG" alt="Image 10"></div>
+                <div class="grid-item"><img src="images/39.PNG" alt="Image 11"></div>
+                <div class="grid-item"><img src="images/12.png" alt="Image 12"></div>
+                <div class="grid-item"><img src="images/13.PNG" alt="Image 13"></div>
+                <div class="grid-item"><img src="images/14.png" alt="Image 14"></div>
+                <div class="grid-item"><img src="images/15.png" alt="Image 15"></div>
+                <div class="grid-item"><img src="images/16.PNG" alt="Image 16"></div>
+                <div class="grid-item"><img src="images/17.png" alt="Image 17"></div>
+                <div class="grid-item"><img src="images/18.png" alt="Image 18"></div>
+                <div class="grid-item"><img src="images/19.PNG" alt="Image 19"></div>
+                <div class="grid-item"><img src="images/23.png" alt="Image 20"></div>
+                <div class="grid-item"><img src="images/24.png" alt="Image 21"></div>
+                <div class="grid-item"><img src="images/25.PNG" alt="Image 22"></div>
+                <div class="grid-item"><img src="images/26.png" alt="Image 23"></div>
+                <div class="grid-item"><img src="images/27.png" alt="Image 24"></div>
+                <div class="grid-item"><img src="images/28.PNG" alt="Image 25"></div>
+                <div class="grid-item"><img src="images/29.png" alt="Image 26"></div>
+                <div class="grid-item"><img src="images/30.png" alt="Image 27"></div>
+                <div class="grid-item"><img src="images/31.PNG" alt="Image 28"></div>
+                <div class="grid-item"><img src="images/32.png" alt="Image 29"></div>
+                <div class="grid-item"><img src="images/33.png" alt="Image 30"></div>
+                <div class="grid-item"><img src="images/34.PNG" alt="Image 31"></div>
+                <div class="grid-item"><img src="images/35.png" alt="Image 32"></div>
+                <div class="grid-item"><img src="images/36.png" alt="Image 33"></div>
+                <div class="grid-item"><img src="images/37.PNG" alt="Image 34"></div>
+                <div class="grid-item"><img src="images/38.png" alt="Image 35"></div>
+            </div>
+        </div>
+    </BODY>
+    <footer>
+        <a href="https://www.facebook.com/profile.php?id=100013555568876" class="fa fa-facebook"></a>
+        <a href="https://www.instagram.com/ka__louai/" class="fa fa-instagram"></a>
+        <p>© 2024 Carspecs.com . All rights reserved</p>
+      </footer>
+</HTML> 
